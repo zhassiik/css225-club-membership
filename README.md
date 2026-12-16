@@ -189,3 +189,26 @@ Every error has the form `{"detail": "message"}`. A 422 also has
 - The frontend writes user text with `textContent`, never `innerHTML`, and a strict Content-Security-Policy is sent for every page.
 - After login, `?next=` only accepts our own page paths, so the login page cannot be used to redirect to other sites.
 - Real secrets stay in `backend/.env`, which git ignores; the repository only has `.env.example`.
+
+## Team and contributions
+
+`main` is protected: every change goes through a pull request that another member reviews.
+
+| Member | Role | Pull requests | Reviewed |
+|---|---|---|---|
+| Student 1 — *name* | Database models, relationships, migrations, ERD, database tests | *links* | Project setup, Student 2's API |
+| Student 2 — *name* | Backend CRUD, business rules, ownership checks, API tests | *links* | Student 1's database, Student 3's UI |
+| Student 3 — *name* | Frontend pages, forms, responsive styling, accessibility | *links* | Frontend integration |
+| Student 4 — zhassiik | Frontend API/auth integration, UI states, integration checks, README, deployment | [#1 project setup](https://github.com/zhassiik/css225-club-membership/pull/1), frontend integration, README and deploy | Student 3's UI, Student 2's API |
+
+## AI-use statement
+
+We used AI coding assistants during the project, as the assignment allows.
+
+- **Student 4:** an AI assistant (Claude) helped write the first versions of `api.js`, `auth.js`, `layout.js`,
+  the login and registration scripts, the deployment config and parts of this README, following our own
+  specification. I read every file, ran the checks from the manual checklist and can explain each line.
+- *Students 1–3: add which tools you used and for what.*
+
+Every member reviewed, tested and can explain the code they submitted. No secrets or personal data were
+shared with AI services.
