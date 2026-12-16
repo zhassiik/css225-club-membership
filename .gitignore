@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: only .env.example is committed
+.env
+*.env
+.env.*
+!.env.example
+
+# Vercel and OS files
+.vercel
+.DS_Store
